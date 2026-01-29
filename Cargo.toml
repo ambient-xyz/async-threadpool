@@ -1,0 +1,13 @@
+[package]
+name = "async-threadpool"
+authors = ["Engineering <engineering@ambientcrypto.ai"]
+version = "0.2.6"
+repository = "https://github.com/ambient-xyz/async-threadpool"
+homepage = "https://ambient.xyz"
+edition = "2024"
+
+[dependencies]
+rayon = "1.11.0"
+thiserror = "2.0.17"
+tokio = { version = "1", features = ["rt", "process", "io-util", "fs", "sync", "macros"] }
+tracing = "0.1"
