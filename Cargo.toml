@@ -1,8 +1,14 @@
 [package]
 name = "async-threadpool"
-authors = ["Engineering <engineering@ambientcrypto.ai"]
+# The closing `>` was missing, which makes the field an unparseable author entry rather than a
+# name/email pair.
+authors = ["Engineering <engineering@ambientcrypto.ai>"]
 version = "0.2.6"
 repository = "https://github.com/ambient-xyz/async-threadpool"
+# Every sibling crate in this workspace declares a license; without one here, `cargo package` and any
+# license-audit tooling treat this crate as unlicensed, which blocks distribution of anything that
+# links it.
+license = "Proprietary"
 homepage = "https://ambient.xyz"
 edition = "2024"
 
